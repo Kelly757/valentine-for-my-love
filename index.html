@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day 💕</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Pacifico&family=Caveat:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fff0f6 0%, #ffd1dc 20%, #ffb3d9 40%, #ff9ec7 60%, #ffadd2 80%, #fff0f6 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 20s ease infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            25% { background-position: 50% 100%; }
+            50% { background-position: 100% 50%; }
+            75% { background-position: 50% 0%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Animated background hearts and flowers */
+        .bg-decorations {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .floating-element {
+            position: absolute;
+            animation: floatAnimation 20s infinite;
+            opacity: 0.4;
+            filter: drop-shadow(0 2px 8px rgba(255, 105, 180, 0.4));
+        }
+
+        @keyframes floatAnimation {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.5;
+            }
+            90% {
+                opacity: 0.5;
+            }
+            100% {
+                transform: translateY(-100vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        /* Animated Background Photos */
+        .bg-photo {
+            position: absolute;
+            width: 250px;
+            height: 250px;
+            border-radius: 25px;
+            opacity: 0.25;
+            animation: photoFloat 30s infinite ease-in-out;
+            object-fit: cover;
+            filter: blur(3px);
+        }
+
+        @keyframes photoFloat {
+            0%, 100% {
+                transform: translateY(0) translateX(0) rotate(0deg) scale(1);
+                opacity: 0.25;
+            }
+            25% {
+                transform: translateY(-40px) translateX(30px) rotate(8deg) scale(1.1);
+                opacity: 0.28;
+            }
+            50% {
+                transform: translateY(-60px) translateX(-30px) rotate(-8deg) scale(0.9);
+                opacity: 0.22;
+            }
+            75% {
+                transform: translateY(-40px) translateX(30px) rotate(5deg) scale(1.05);
+                opacity: 0.25;
+            }
+        }
+
+        /* Sparkle Effects */
+        .sparkle {
+            position: fixed;
+            pointer-events: none;
+            animation: sparkleAnim 2s ease-out forwards;
+            z-index: 9999;
+            font-size: 20px;
+        }
+
+        @keyframes sparkleAnim {
+            0% {
+                opacity: 1;
+                transform: translateY(0) scale(0.5);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) scale(1.5);
+            }
+        }
+
+        .container {
+            max-width: 1000px;
+            width: 100%;
+            padding: 50px;
+            z-index: 10;
+            position: relative;
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .heart-header {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        .big-heart {
+            font-size: 140px;
+            animation: heartPulse 1.5s infinite ease-in-out;
+            display: inline-block;
+            filter: drop-shadow(0 15px 35px rgba(255, 71, 87, 0.6));
+        }
+
+        @keyframes heartPulse {
+            0%, 100% { 
+                transform: scale(1);
+            }
+            25% { 
+                transform: scale(1.2);
+            }
+            50% { 
+                transform: scale(1.05);
+            }
+            75% {
+                transform: scale(1.15);
+            }
+        }
+
+        /* Cute decorative hearts around main heart */
+        .heart-decoration {
+            position: absolute;
+            font-size: 30px;
+            animation: floatHeart 3s ease-in-out infinite;
+            opacity: 0.7;
+        }
+
+        .heart-deco-1 {
+            top: -20px;
+            left: 20%;
+            animation-delay: 0s;
+        }
+
+        .heart-deco-2 {
+            top: -20px;
+            right: 20%;
+            animation-delay: 0.5s;
+        }
+
+        .heart-deco-3 {
+            bottom: 20px;
+            left: 15%;
+            animation-delay: 1s;
+        }
+
+        .heart-deco-4 {
+            bottom: 20px;
+            right: 15%;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes floatHeart {
+            0%, 100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-15px) rotate(10deg);
+            }
+        }
+
+        .main-title {
+            text-align: center;
+            font-family: 'Pacifico', cursive;
+            color: #fff;
+            font-size: 52px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-weight: 400;
+            text-shadow: 4px 4px 8px rgba(255, 105, 180, 0.5),
+                         0 0 20px rgba(255, 182, 193, 0.6),
+                         0 0 40px rgba(255, 192, 203, 0.4);
+            animation: titleGlow 3s ease-in-out infinite;
+            position: relative;
+        }
+
+        @keyframes titleGlow {
+            0%, 100% {
+                text-shadow: 4px 4px 8px rgba(255, 105, 180, 0.5),
+                             0 0 20px rgba(255, 182, 193, 0.6);
+            }
+            50% {
+                text-shadow: 4px 4px 12px rgba(255, 71, 87, 0.8),
+                             0 0 30px rgba(255, 182, 193, 0.9),
+                             0 0 50px rgba(255, 192, 203, 0.7);
+            }
+        }
+
+        .highlight {
+            color: #ff1493;
+            text-shadow: 0 0 15px rgba(255, 255, 255, 1),
+                         0 0 30px rgba(255, 105, 180, 0.8);
+            display: inline-block;
+            animation: highlightPulse 2s ease-in-out infinite;
+        }
+
+        @keyframes highlightPulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .counter-section {
+            text-align: center;
+            margin: 50px auto;
+            padding: 45px;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 182, 193, 0.25) 100%);
+            backdrop-filter: blur(15px);
+            border-radius: 40px;
+            border: 3px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 12px 40px rgba(255, 105, 180, 0.4),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .counter-section::before {
+            content: '💕';
+            position: absolute;
+            top: 15px;
+            left: 20px;
+            font-size: 35px;
+            opacity: 0.4;
+            animation: heartBeat 2s ease-in-out infinite;
+        }
+
+        .counter-section::after {
+            content: '💕';
+            position: absolute;
+            top: 15px;
+            right: 20px;
+            font-size: 35px;
+            opacity: 0.4;
+            animation: heartBeat 2s ease-in-out infinite;
+            animation-delay: 1s;
+        }
+
+        @keyframes heartBeat {
+            0%, 100% {
+                transform: scale(1);
+            }
+            25% {
+                transform: scale(1.2);
+            }
+            50% {
+                transform: scale(1);
+            }
+        }
+
+        .counter-title {
+            font-size: 24px;
+            margin-bottom: 25px;
+            color: #fff;
+            font-weight: 600;
+            text-shadow: 3px 3px 6px rgba(255, 105, 180, 0.4);
+            font-family: 'Caveat', cursive;
+        }
+
+        .counter-display {
+            font-size: 85px;
+            font-weight: 700;
+            background: linear-gradient(45deg, #ff1493, #ff69b4, #ff1493);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: gradientText 3s ease infinite;
+            text-shadow: none;
+            margin-bottom: 20px;
+            font-family: 'Pacifico', cursive;
+            filter: drop-shadow(0 5px 15px rgba(255, 105, 180, 0.5));
+        }
+
+        @keyframes gradientText {
+            0%, 100% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+        }
+
+        .counter-label {
+            font-size: 22px;
+            color: #fff;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3);
+        }
+
+        .date-display {
+            font-size: 26px;
+            margin-top: 25px;
+            color: #fff;
+            font-weight: 600;
+            text-shadow: 2px 2px 4px rgba(255, 105, 180, 0.3);
+            font-family: 'Dancing Script', cursive;
+        }
+
+        .buttons-section {
+            display: flex;
+            gap: 35px;
+            justify-content: center;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            padding: 24px 50px;
+            font-size: 24px;
+            font-weight: 700;
+            border: none;
+            border-radius: 70px;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            color: white;
+            background: linear-gradient(135deg, rgba(255, 105, 180, 0.4) 0%, rgba(255, 182, 193, 0.4) 100%);
+            backdrop-filter: blur(15px);
+            border: 3px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 12px 35px rgba(255, 105, 180, 0.3),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.6);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255, 255, 255, 0.3) 0%, transparent 70%);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s ease, height 0.6s ease;
+        }
+
+        .btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .btn:hover {
+            transform: translateY(-8px) scale(1.08);
+            box-shadow: 0 20px 50px rgba(255, 105, 180, 0.6),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            border-color: rgba(255, 255, 255, 0.9);
+        }
+
+        .btn:active {
+            transform: translateY(-4px) scale(1.05);
+        }
+
+        .icon {
+            font-size: 32px;
+            animation: iconBounce 1.5s ease-in-out infinite;
+            position: relative;
+            z-index: 1;
+        }
+
+        @keyframes iconBounce {
+            0%, 100% { 
+                transform: translateY(0) rotate(0deg); 
+            }
+            25% {
+                transform: translateY(-8px) rotate(-5deg);
+            }
+            50% { 
+                transform: translateY(0) rotate(0deg); 
+            }
+            75% {
+                transform: translateY(-5px) rotate(5deg);
+            }
+        }
+
+        /* Music Control */
+        .music-control {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, rgba(255, 105, 180, 0.5) 0%, rgba(255, 182, 193, 0.5) 100%);
+            backdrop-filter: blur(15px);
+            padding: 18px 28px;
+            border-radius: 50px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: white;
+            font-weight: 600;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.5);
+            transition: all 0.3s ease;
+            z-index: 100;
+        }
+
+        .music-control:hover {
+            transform: scale(1.1);
+            box-shadow: 0 15px 40px rgba(255, 105, 180, 0.6);
+        }
+
+        .music-icon {
+            font-size: 28px;
+            animation: musicPulse 1s ease-in-out infinite;
+        }
+
+        @keyframes musicPulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.15);
+            }
+        }
+
+        /* Rose Decorations */
+        .roses-decoration {
+            position: fixed;
+            font-size: 80px;
+            z-index: 5;
+            animation: roseFloat 4s ease-in-out infinite;
+            filter: drop-shadow(0 5px 15px rgba(255, 105, 180, 0.4));
+        }
+
+        .rose-left {
+            left: 5%;
+            top: 20%;
+        }
+
+        .rose-right {
+            right: 5%;
+            top: 20%;
+            animation-delay: 2s;
+        }
+
+        @keyframes roseFloat {
+            0%, 100% {
+                transform: translateY(0) rotate(-10deg);
+            }
+            50% {
+                transform: translateY(-20px) rotate(10deg);
+            }
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(8px);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, rgba(255, 240, 246, 0.98) 0%, rgba(255, 228, 241, 0.98) 100%);
+            border-radius: 40px;
+            max-width: 1000px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(255, 105, 180, 0.6),
+                        inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            border: 3px solid rgba(255, 255, 255, 0.6);
+            position: relative;
+            animation: modalSlideIn 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+        }
+
+        @keyframes modalSlideIn {
+            from {
+                transform: scale(0.8) translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1) translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 25px;
+            right: 30px;
+            font-size: 45px;
+            color: #ff1493;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            line-height: 1;
+            font-weight: 300;
+            z-index: 10;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+        }
+
+        .close-btn:hover {
+            transform: rotate(90deg) scale(1.2);
+            color: #ff69b4;
+            background: rgba(255, 255, 255, 0.8);
+        }
+
+        .modal-title {
+            font-family: 'Pacifico', cursive;
+            font-size: 40px;
+            color: #ff1493;
+            text-align: center;
+            margin-bottom: 40px;
+            text-shadow: 3px 3px 6px rgba(255, 105, 180, 0.3);
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .photo-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+            transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+            border: 4px solid rgba(255, 255, 255, 0.8);
+            background: white;
+        }
+
+        .photo-item::before {
+            content: '💕';
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 30px;
+            opacity: 0;
+            transition: all 0.3s ease;
+            z-index: 2;
+            filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.3));
+        }
+
+        .photo-item:hover::before {
+            opacity: 1;
+            transform: scale(1.2) rotate(15deg);
+        }
+
+        .photo-item:hover {
+            transform: translateY(-12px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(255, 105, 180, 0.5);
+            border-color: #ff69b4;
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+            transition: all 0.4s ease;
+        }
+
+        .photo-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .letter-paper {
+            background: linear-gradient(to bottom, #fffaf0 0%, #fff5f0 100%);
+            padding: 50px;
+            border-radius: 25px;
+            box-shadow: inset 0 0 0 2px rgba(255, 105, 180, 0.2),
+                        0 10px 30px rgba(255, 105, 180, 0.2);
+            position: relative;
+            border: 3px solid rgba(255, 192, 203, 0.3);
+        }
+
+        .letter-paper::before {
+            content: '💌';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 40px;
+            opacity: 0.3;
+        }
+
+        .letter-paper::after {
+            content: '💌';
+            position: absolute;
+            bottom: 20px;
+            right: 20px;
+            font-size: 40px;
+            opacity: 0.3;
+        }
+
+        .letter-content {
+            font-family: 'Caveat', cursive;
+            font-size: 24px;
+            line-height: 2.2;
+            color: #333;
+            white-space: pre-line;
+            padding: 20px;
+            text-align: left;
+            position: relative;
+        }
+
+        /* Scrollbar Styling */
+        .modal-content::-webkit-scrollbar {
+            width: 12px;
+        }
+
+        .modal-content::-webkit-scrollbar-track {
+            background: rgba(255, 192, 203, 0.2);
+            border-radius: 10px;
+        }
+
+        .modal-content::-webkit-scrollbar-thumb {
+            background: linear-gradient(to bottom, #ff69b4, #ff1493);
+            border-radius: 10px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .modal-content::-webkit-scrollbar-thumb:hover {
+            background: linear-gradient(to bottom, #ff1493, #ff69b4);
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .main-title {
+                font-size: 36px;
+            }
+
+            .big-heart {
+                font-size: 100px;
+            }
+
+            .counter-display {
+                font-size: 60px;
+            }
+
+            .buttons-section {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            .btn {
+                width: 100%;
+                justify-content: center;
+                padding: 20px 40px;
+            }
+
+            .modal-content {
+                padding: 35px 25px;
+            }
+
+            .modal-title {
+                font-size: 32px;
+            }
+
+            .letter-paper {
+                padding: 30px 20px;
+            }
+
+            .letter-content {
+                font-size: 20px;
+                padding: 15px;
+            }
+
+            .roses-decoration {
+                font-size: 50px;
+            }
+
+            .photo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .heart-decoration {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Background Audio -->
+    <audio id="bgMusic" loop>
+        <source src="https://res.cloudinary.com/ddkd9lxpr/video/upload/v1770885309/love_p36v62.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Background Decorations -->
+    <div class="bg-decorations" id="bgDecorations"></div>
+
+    <!-- Rose Decorations -->
+    <div class="roses-decoration rose-left">🌹</div>
+    <div class="roses-decoration rose-right">🌹</div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <div class="heart-header">
+            <div class="heart-decoration heart-deco-1">💕</div>
+            <div class="heart-decoration heart-deco-2">💘</div>
+            <div class="big-heart">💖</div>
+            <div class="heart-decoration heart-deco-3">💗</div>
+            <div class="heart-decoration heart-deco-4">💝</div>
+        </div>
+
+        <h1 class="main-title">
+            ချစ်ရတဲ့ <span class="highlight">ကိုကို့ရဲ့ ကလေးလေး</span><br>
+            Happy Valentine's Day ပါ။
+        </h1>
+
+        <div class="counter-section">
+            <div class="counter-title">ကိုကိုတို့ ချစ်သူဖြစ်ခဲ့တာ</div>
+            <div class="counter-display" id="dayCounter">0</div>
+            <div class="counter-label">ရက်ပြည့်ပါပြီ</div>
+            <div class="date-display">01 October 2022</div>
+        </div>
+
+        <div class="buttons-section">
+            <button class="btn btn-photos" onclick="openModal('photos')">
+                <span class="icon">📷</span>
+                <span>Photos</span>
+            </button>
+            <button class="btn btn-letter" onclick="openModal('letter')">
+                <span class="icon">💌</span>
+                <span>Letter</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl" onclick="toggleMusic()">
+        <span class="music-icon" id="musicIcon">🎵</span>
+        <span class="music-text" id="musicText">Playing</span>
+    </div>
+
+    <!-- Photos Modal -->
+    <div class="modal" id="photosModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('photos')">&times;</span>
+            <h2 class="modal-title">ကလေးလေးနဲ့ကိုကိုတို့ရဲ့ အမှတ်တရများ 💖</h2>
+            <div class="photo-grid">
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885309/8_gcvag5.jpg" alt="Memory 1">
+                </div>
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885308/3_wisnkg.jpg" alt="Memory 2">
+                </div>
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885308/1_e3dsj3.jpg" alt="Memory 3">
+                </div>
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770889356/7_w1ecsx.jpg" alt="Memory 4">
+                </div>
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770889356/6_refkam.jpg" alt="Memory 5">
+                </div>
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885308/4_l2s7lo.jpg" alt="Memory 6">
+                </div>
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885309/5_cnufym.jpg" alt="Memory 7">
+                </div>
+                <div class="photo-item">
+                    <img src="https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770889356/2_ftucjj.jpg" alt="Memory 8">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Letter Modal -->
+    <div class="modal" id="letterModal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal('letter')">&times;</span>
+            <h2 class="modal-title">ချစ်သူအတွက် စာ 💌</h2>
+            <div class="letter-paper">
+                <div class="letter-content" id="letterContent">
+ချစ်ရတဲ့ ကလေးလေးရေ၊
+
+ကိုကိုတို့ရဲ့ချစ်ခြင်းမေတ္တာတွေက အချိန်တွေ ကြာလာလေလေ ပို၍ခိုင်မာလာလေလေပါပဲ။ 
+
+ကလေးလေးနဲ့အတူတူဖြတ်သန်းရတဲ့ တစ်ရက်တစ်ရက်တိုင်းဟာ ကိုကို့အတွက် အဖိုးမဖြတ်နိုင်တဲ့ အမှတ်တရတွေပါ။
+
+ဒီ Valentine's Day မှာ ကလေးလေးကို ကိုကို ဘယ်လောက်ချစ်တယ်ဆိုတာ ပြောပြချင်ပါတယ်။
+
+ကလေးလေးက ကိုကို့ရဲ့ အချစ်၊ ကိုကို့ရဲ့ ဘဝ၊ ကျွန်တော့်ရဲ့အရာအားလုံးပါ။
+
+ယောဂီမလေးကို ချစ်တဲ့အကြောင်းတွေပြောနေတော့ သီလပျက်မှာလဲကြောက်ရပါတယ်။😅
+
+အများကြီးကျစ်ပါတယ် ကယေးတေးတေးယေး 😽
+ကိုကို
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Sparkle effect on click
+        document.addEventListener('click', function(e) {
+            createSparkle(e.clientX, e.clientY);
+        });
+
+        function createSparkle(x, y) {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.textContent = ['✨', '💫', '⭐', '🌟'][Math.floor(Math.random() * 4)];
+            sparkle.style.left = x + 'px';
+            sparkle.style.top = y + 'px';
+            document.body.appendChild(sparkle);
+
+            setTimeout(() => sparkle.remove(), 2000);
+        }
+
+        // Background Music with auto-play
+        const bgMusic = document.getElementById('bgMusic');
+        const musicControl = document.getElementById('musicControl');
+        const musicIcon = document.getElementById('musicIcon');
+        const musicText = document.getElementById('musicText');
+        let isPlaying = false;
+
+        // Try to auto-play music at 50% volume
+        window.addEventListener('load', () => {
+            bgMusic.volume = 0.5;
+            bgMusic.play().then(() => {
+                isPlaying = true;
+                updateMusicControl();
+            }).catch(error => {
+                // If auto-play is blocked, show play button
+                isPlaying = false;
+                updateMusicControl();
+            });
+        });
+
+        function toggleMusic() {
+            if (isPlaying) {
+                bgMusic.pause();
+                isPlaying = false;
+            } else {
+                bgMusic.play();
+                isPlaying = true;
+            }
+            updateMusicControl();
+        }
+
+        function updateMusicControl() {
+            if (isPlaying) {
+                musicIcon.textContent = '🎵';
+                musicText.textContent = 'Playing';
+            } else {
+                musicIcon.textContent = '🔇';
+                musicText.textContent = 'Paused';
+            }
+        }
+
+        // Click anywhere to start music (if blocked by browser)
+        document.body.addEventListener('click', () => {
+            if (!isPlaying && bgMusic.paused) {
+                bgMusic.play().then(() => {
+                    isPlaying = true;
+                    updateMusicControl();
+                }).catch(() => {});
+            }
+        }, { once: true });
+
+        // Update day counter
+        function updateDayCounter() {
+            const startDate = new Date('2022-10-01');
+            const today = new Date();
+            const diffTime = Math.abs(today - startDate);
+            const diffDays = Math.ceil(diffTime / (1000 * 60 * 60 * 24));
+            document.getElementById('dayCounter').textContent = diffDays;
+        }
+
+        // Modal functions
+        function openModal(type) {
+            const modal = document.getElementById(type + 'Modal');
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(type) {
+            const modal = document.getElementById(type + 'Modal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal when clicking outside
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            }
+        }
+
+        // Create floating background elements
+        function createFloatingElement() {
+            const element = document.createElement('div');
+            element.className = 'floating-element';
+            const emojis = ['💕', '💖', '💗', '💝', '💘', '🌹', '🌸', '🦋', '✨', '💫', '🌺', '🎀', '💐'];
+            element.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+            element.style.left = Math.random() * 100 + '%';
+            element.style.fontSize = (Math.random() * 35 + 25) + 'px';
+            element.style.animationDelay = Math.random() * 5 + 's';
+            element.style.animationDuration = (Math.random() * 10 + 15) + 's';
+            document.getElementById('bgDecorations').appendChild(element);
+
+            setTimeout(() => element.remove(), 20000);
+        }
+
+        // Create animated background photos - Fixed positions to prevent overlay
+        function createBackgroundPhotos() {
+            const photos = [
+                'https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885309/8_gcvag5.jpg',
+                'https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885308/3_wisnkg.jpg',
+                'https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770885308/1_e3dsj3.jpg',
+                'https://res.cloudinary.com/ddkd9lxpr/image/upload/v1770889356/7_w1ecsx.jpg'
+            ];
+            
+            // Fixed positions - one in each corner area to prevent overlay
+            const positions = [
+                { left: '5%', top: '10%' },      // Top left
+                { left: '75%', top: '15%' },     // Top right
+                { left: '10%', top: '70%' },     // Bottom left
+                { left: '70%', top: '75%' }      // Bottom right
+            ];
+            
+            photos.forEach((photo, index) => {
+                const img = document.createElement('img');
+                img.className = 'bg-photo';
+                img.src = photo;
+                img.style.left = positions[index].left;
+                img.style.top = positions[index].top;
+                img.style.animationDelay = (index * 2) + 's';
+                img.style.animationDuration = (30 + index * 3) + 's';
+                document.getElementById('bgDecorations').appendChild(img);
+            });
+        }
+
+        // Initialize
+        updateDayCounter();
+
+        // Create floating elements periodically
+        setInterval(createFloatingElement, 800);
+
+        // Create initial batch
+        for (let i = 0; i < 15; i++) {
+            setTimeout(createFloatingElement, i * 150);
+        }
+
+        // Create 4 background photos in fixed positions
+        createBackgroundPhotos();
+
+        // Update counter daily
+        setInterval(updateDayCounter, 86400000);
+    </script>
+</body>
+</html>
